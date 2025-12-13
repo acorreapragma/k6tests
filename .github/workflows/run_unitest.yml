@@ -1,0 +1,22 @@
+name: run unit test of featrue branches
+
+on:
+  push:
+    branches: 
+      'feature/*'
+
+jobs:
+  run_unit_test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v6.0.1
+
+      - name: run unit test
+        run: mvn test
+      
+  
+
+
+
