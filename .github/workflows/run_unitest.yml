@@ -3,7 +3,7 @@ name: run unit test of featrue branches
 on:
   push:
     branches: 
-      'features/*'
+      'main/*'
 
 jobs:
   run_unit_test:
