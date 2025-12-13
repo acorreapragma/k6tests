@@ -2,8 +2,8 @@ name: run unit test of featrue branches
 
 on:
   push:
-    branches: 
-      'main/*'
+    branches:
+      - main
 
 jobs:
   run_unit_test:
