@@ -29,3 +29,4 @@ Este proyecto utiliza k6 para ejecutar pruebas de rendimiento, carga y estrés s
 
 
 ### Testing
+### Test v2
