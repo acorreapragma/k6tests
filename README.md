@@ -15,6 +15,7 @@ Este proyecto utiliza k6 para ejecutar pruebas de rendimiento, carga y estrés s
   * Throughput
 
   * Tasa de errores
+    
   * Uso de recursos (cuando se integra con monitoreo)
 ## 🧰 Tecnologías Utilizadas
 
