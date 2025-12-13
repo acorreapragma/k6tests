@@ -17,7 +17,6 @@ Este proyecto utiliza k6 para ejecutar pruebas de rendimiento, carga y estrés s
   * Tasa de errores
     
   * Uso de recursos (cuando se integra con monitoreo)
- 
 ## 🧰 Tecnologías Utilizadas
 
 * k6 – Herramienta de pruebas de rendimiento
@@ -27,4 +26,3 @@ Este proyecto utiliza k6 para ejecutar pruebas de rendimiento, carga y estrés s
 * Linux / MacOS / Windows
 
 * (Opcional) InfluxDB + Grafana – Monitoreo y visualización de métricas
-
